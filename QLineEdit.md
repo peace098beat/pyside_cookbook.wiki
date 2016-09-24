@@ -21,7 +21,7 @@ class SimpleDialog(QDialog):
         self.lineEditInput = QLineEdit(self)
         self.lineEditInput.clear()
         self.lineEditInput.setText("")
-        self.lineEditInput.text = ""
+        t = self.lineEditInput.text() # getter
         self.lineEditInput.setEchoMode(QLineEdit.Normal)  # 通常
         self.lineEditInput.setEchoMode(QLineEdit.NoEcho)  # 非表示
         self.lineEditInput.setEchoMode(QLineEdit.Password)  # ※印
@@ -30,6 +30,7 @@ class SimpleDialog(QDialog):
         # UI : Label
         self.label = QLabel("&Edit", self)
         self.label.setText("name")
+        t = self.label.text() # getter
         self.label.setFrameStyle(QFrame.Panel | QFrame.Sunken)
         self.label.setAlignment(Qt.AlignBottom | Qt.AlignRight)
         self.label.setBuddy(self.lineEditInput)
