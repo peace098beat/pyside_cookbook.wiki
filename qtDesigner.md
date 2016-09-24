@@ -3,7 +3,7 @@ Qt Designer を使った画面の作成と表示
 PySide をインストールすると、一緒に Qt Designer も入っています。 場所はちょっとわかりづらいですがPython のインストール場所\Lib\site-packages\PySide内にdesigner.exeがあります。 英語ですが、特に問題なく使用できます。
 
 
-ui ファイルを直接読み込む場合
+### ui ファイルを直接読み込む場合
 ```python
 
 import os
@@ -23,9 +23,11 @@ if __name__ == "__main__":
 ```
 
 
-.uiファイルを.pyファイルに変換して使う
+### .uiファイルを.pyファイルに変換して使う
+
 pyside-uic.exe Ui_.ui > Ui_.py
 
+#### 継承
 ```python
 
 from PySide.QtCore import *
@@ -47,7 +49,7 @@ if __name__ == "__main__":
 
 ```
 
-
+### インスタンス化
 ```python
 
 from PySide.QtCore import *
