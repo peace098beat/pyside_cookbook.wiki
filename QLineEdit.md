@@ -1,5 +1,8 @@
-https://srinikom.github.io/pyside-docs/PySide/QtGui/QLineEdit.html#PySide.QtGui.PySide.QtGui.QLineEdit.textChanged
+[PySide:QLineEdit](https://srinikom.github.io/pyside-docs/PySide/QtGui/QLineEdit.html#PySide.QtGui.PySide.QtGui.QLineEdit.textChanged)
 
+[PySide:QLabel](https://srinikom.github.io/pyside-docs/PySide/QtGui/QLabel.html#PySide.QtGui.PySide.QtGui.QLabel.setBuddy)
+
+QLineEditとQLableでひとまず使うメソッド
 
 
 ```python
