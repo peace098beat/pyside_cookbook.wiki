@@ -1,3 +1,4 @@
+http://t2y.hatenablog.jp/entry/20100914/1284436133
 
 ```python
 
