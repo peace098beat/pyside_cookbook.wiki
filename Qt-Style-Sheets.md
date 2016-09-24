@@ -1,4 +1,5 @@
-
+### Gallery of Qt CSS Based Styles
+https://wiki.qt.io/Style-CSSBased
 ### QDark Style Sheet
 
 https://github.com/peace098beat/QDarkStyleSheet
