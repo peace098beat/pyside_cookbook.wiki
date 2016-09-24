@@ -1,4 +1,4 @@
-[:contents]
+[contents]
 
 ## Qt Designer を使った画面の作成と表示
 
