@@ -1,3 +1,5 @@
+[PySide:QWebkit](https://deptinfo-ensip.univ-poitiers.fr/ENS/pyside-docs/PySide/QtWebKit/QWebView.html)
+
 ```python
 # ブラウザの作成
 self.browser = QWebView(self)
