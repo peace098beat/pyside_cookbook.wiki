@@ -11,3 +11,9 @@ vbox.addWidget(self.browser)
 # self.setSizePolicy(QSizePolicy.Expanding, QSizePolicy.Expanding)
 self.setSizePolicy(QSizePolicy.Fixed, QSizePolicy.Fixed)
 ```
+
+### Youtubeの観覧
+初期状態ではプラグインの許可がなく動画再生できない
+```python
+self.browser.settings().setAttribute(QWebSettings.PluginsEnabled, True)
+```
