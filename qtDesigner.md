@@ -1,3 +1,5 @@
+[:contents]
+
 ## Qt Designer を使った画面の作成と表示
 
 PySide をインストールすると、一緒に Qt Designer も入っています。 場所はちょっとわかりづらいですがPython のインストール場所\Lib\site-packages\PySide内にdesigner.exeがあります。 英語ですが、特に問題なく使用できます。
@@ -76,6 +78,8 @@ if __name__ == '__main__':
 ```
 
 ## リソースファイルを使う方法
+http://log.noiretaya.com/259 http://flame-blaze.net/archives/3041
+
 ```bash
 パスを通す
 PATH C:Anaconda2_32bit\Lib\site-packages\PySide\
