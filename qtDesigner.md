@@ -76,16 +76,19 @@ if __name__ == '__main__':
 ```
 
 ## リソースファイルを使う方法
-```python
+```bash
 パスを通す
-
 PATH C:Anaconda2_32bit\Lib\site-packages\PySide\
 変換
-
 pyside-rcc -py2  Resource.qrc > Resource_rc.py
-インポート
+```
 
+```
+インポート
 import PC_Momentum_Logger.Resource_rc
+```
+```
+Resource_rc
 <RCC>
    <qresource prefix="/" >
        <file>jquery.min.js</file>
