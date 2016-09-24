@@ -1,4 +1,4 @@
-Qt Designer を使った画面の作成と表示
+## Qt Designer を使った画面の作成と表示
 
 PySide をインストールすると、一緒に Qt Designer も入っています。 場所はちょっとわかりづらいですがPython のインストール場所\Lib\site-packages\PySide内にdesigner.exeがあります。 英語ですが、特に問題なく使用できます。
 
@@ -74,3 +74,23 @@ if __name__ == '__main__':
   app.exec_(sys.exit())
 
 ```
+
+## リソースファイルを使う方法
+```python
+パスを通す
+
+PATH C:Anaconda2_32bit\Lib\site-packages\PySide\
+変換
+
+pyside-rcc -py2  Resource.qrc > Resource_rc.py
+インポート
+
+import PC_Momentum_Logger.Resource_rc
+<RCC>
+   <qresource prefix="/" >
+       <file>jquery.min.js</file>
+       <file>overwrite.css</file>
+   </qresource>
+</RCC>
+```
+
