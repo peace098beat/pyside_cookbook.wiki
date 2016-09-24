@@ -15,7 +15,7 @@ https://www.continuum.io/downloads
 
 (後々PyInstallerやPy2exeでexe配布するなら32bitにしておくのが無難)
 
-```cmd
+```console
 > python -V
 Python 3.5.2 :: Anaconda 4.1.1 (32-bit)
 
@@ -27,7 +27,7 @@ Python 3.5.2 |Anaconda 4.1.1 (32-bit)| (default, Jul  5 2016, 11:45:57) [MSC v.1
 
 anacondaは`conda create`コマンドで仮想環境を構築できる.
 
-```
+```python
 conda create --name 環境名(任意) python=構築するpythonのヴァージョン
 
 conda create --name pyqt34 python=3.4
@@ -90,7 +90,7 @@ except:
 
 ### qtDesigner
 Windowsパスの追加. Windowsの環境変数へ以下のパスを追加する。これでpyside-uicが使えるようになる。
-```
+```python
 C:\Users\FiFi\Anaconda3(32bit)\envs\pyside33\Lib\site-packages\PySide
 ```
 
