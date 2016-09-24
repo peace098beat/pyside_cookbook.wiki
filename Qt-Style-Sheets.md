@@ -1,5 +1,5 @@
 
-# Qt Style Sheets Examples | Qt Documentation
+## Qt Style Sheets Examples | Qt Documentation
 
 http://doc.qt.io/qt-4.8/stylesheet-examples.html
 
