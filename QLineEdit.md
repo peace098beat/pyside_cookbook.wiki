@@ -36,7 +36,7 @@ class SimpleDialog(QDialog):
         layout.addWidget(self.label)
         layout.addWidget(self.lineEditInput)
 
-        # Slot
+        # Signal and Slot
         self.lineEditInput.textChanged.connect(self.label.setText)  # 同じ
         self.lineEditInput.textEdited.connect(self.label.setText)  # 同じ
 
