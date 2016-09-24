@@ -15,7 +15,7 @@ https://www.continuum.io/downloads
 
 (後々PyInstallerやPy2exeでexe配布するなら32bitにしておくのが無難)
 
-```
+```cmd
 > python -V
 Python 3.5.2 :: Anaconda 4.1.1 (32-bit)
 
