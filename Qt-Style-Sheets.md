@@ -8,7 +8,7 @@ http://doc.qt.io/qt-4.8/stylesheet-examples.html
 http://melpystudio.blog82.fc2.com/blog-entry-172.html
 
 
-```python
+```css
 /*Complex Selector Example*/
 QLineEdit { color: red }
 QLineEdit[readOnly="true"] { color: gray }
