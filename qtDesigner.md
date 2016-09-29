@@ -1,5 +1,18 @@
 [contents]
 
+## エラー対策
+pyside-uicを実行するとコマンドがないとエラー．
+
+原因/解決方法
+
+原因はcondaを使ってpysideをインストールしたために発生している．conda uninstallで削除して後．pipを使って入れなおすと解消．
+
+```bash
+conda uninstall pyside
+
+pip install pyside
+```
+
 ## Qt Designer を使った画面の作成と表示
 
 PySide をインストールすると、一緒に Qt Designer も入っています。 場所はちょっとわかりづらいですがPython のインストール場所\Lib\site-packages\PySide内にdesigner.exeがあります。 英語ですが、特に問題なく使用できます。
