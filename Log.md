@@ -43,7 +43,7 @@ logger = logging.getLogger('app')
 
 logging.conf
 
-```python
+```config
 [loggers]
 keys=root, app
 
