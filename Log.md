@@ -29,7 +29,7 @@ NOTSET      0   全てを出力。基本的に設定用の値
 %(thread)d  スレッドID
 ```
 
-### 
+### 使い方
 ```python
 import logging
 import logging.config
@@ -37,6 +37,13 @@ import traceback
 
 logging.config.fileConfig(fname='logging.conf')
 logger = logging.getLogger('app')
+
+# test
+for i in range(10000):
+    logger.error("Raise Error!") # 40  重大な問題用
+    logger.warning("Warning..") #  30  実行機能で問題が発生した場合用
+    logger.info("Hello Logger :D") # 20  動作情報表示用
+    logger.debug("Hello Logger is run...") # 10  詳細な情報表示用
 ```
 
 ### config
