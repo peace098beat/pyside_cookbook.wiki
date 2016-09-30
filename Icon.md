@@ -34,6 +34,7 @@ def MyWidget(QWidget):
 
 
 ### QPushButton
+QPushButtonの背景画像を変更するには[トリック](https://forum.qt.io/topic/40151/solved-scaled-background-image-using-stylesheet/3)が必要．`background-image`ではなくて`border-image`を使うことで設定できる．
 
 ```python
 # btns
