@@ -1167,3 +1167,107 @@ QRadioButton::indicator:checked:pressed {
     image: url(:/images/radiobutton_checked_pressed.png);
 }
 ```
+
+## QTreeView
+
+```python
+
+QTreeView, QListView
+{
+    border: 1px solid #111;
+    background-color: #202020;;
+    color: #bbb
+}
+
+
+QListView::item:!selected:hover, QListView::item:!selected:hover, QTreeView::item:!selected:hover  {
+    background: rgba(0, 0, 0, 0);
+    outline: 0;
+    color: #bbb
+}
+
+QListView::item:selected:hover, QListView::item:selected:hover, QTreeView::item:selected:hover  {
+    background: #2d2d2d;
+    color: #bbb;
+}
+
+ 
+
+QListView::item:!selected:hover, QListView::item:!selected:hover, QTreeView::item:!selected:hover  {
+    background: rgba(0, 0, 0, 0);
+    outline: 0;
+    color: #eff0f1
+}
+
+QListView::item:selected:hover, QListView::item:selected:hover, QTreeView::item:selected:hover  {
+    background: #2d2d2d;
+    color: #eff0f1;
+}
+
+
+QTableView::item:pressed, QListView::item:pressed, QTreeView::item:pressed  {
+    background: #2d2d2d;
+    color: #eff0f1;
+}
+
+QTableView::item:selected:active, QTreeView::item:selected:active, QListView::item:selected:active  {
+    background: #2d2d2d;
+    color: #eff0f1;
+}
+
+
+QTableView, 
+QHeaderView
+{
+	border-radius: 0px;
+}
+
+QHeaderView
+{
+	background-color: #303030;
+	border: 0px transparent;
+	border-radius: 0px;
+	margin: 0px;
+	padding: 0px;
+
+}
+ 
+QHeaderView::section  {
+	background-color: #303030;
+	color: #eff0f1;
+	padding: 5px;
+	border: 0px solid #111;
+	border-radius: 0px;
+	text-align: center;
+}
+
+QHeaderView::section::vertical::first, 
+QHeaderView::section::vertical::only-one
+{
+	border-top: 1px solid #111;
+}
+
+QHeaderView::section::vertical
+{
+	border-top: transparent;
+}
+
+QHeaderView::section::horizontal::first, 
+QHeaderView::section::horizontal::only-one
+{
+	border-left: 0px solid #111;
+}
+
+QHeaderView::section::horizontal
+{
+	border-left: transparent;
+}
+
+QHeaderView::section:checked
+{
+	color: white;
+	background-color: #303030;
+}
+
+
+```
