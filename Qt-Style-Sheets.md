@@ -1170,7 +1170,7 @@ QRadioButton::indicator:checked:pressed {
 
 ## QTreeView
 
-```python
+```css
 
 QTreeView, QListView
 {
