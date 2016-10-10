@@ -33,7 +33,9 @@ $ echo 'eval "$(pyenv init -)"' >> ~/.bashrc
 $ source ~/.bashrc
 ```
 
-2. anacondaをインストールします。 3系でも2系でもどっちでもいいですが、3で殆どの場合不都合が無いです。 pyenvで両方共存させることも可能ですが、condaで2/3の切り替えができるので片方でいいです。
+2. anacondaをインストールします。 
+>3系でも2系でもどっちでもいいですが、3で殆どの場合不都合が無いです。 pyenvで両方共存させることも可能ですが、condaで2/3の切り替えができるので片方でいいです。
+
 ```bash
 $ pyenv install -l | grep ana
 # 最新版を確認。anaconda3-2.5.0 (2系はanaconda-2.5.0)
