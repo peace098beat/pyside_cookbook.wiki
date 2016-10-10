@@ -25,7 +25,7 @@ curlやsqlite3,opensslなどを一緒にインストールして動作をのっ�
 
 ### 環境構築方法
 1. pyenvをインストールします。
-```python
+```bash
 $ git clone https://github.com/yyuu/pyenv.git ~/.pyenv
 $ echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
 $ echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
@@ -34,7 +34,7 @@ $ source ~/.bashrc
 ```
 
 2. anacondaをインストールします。 3系でも2系でもどっちでもいいですが、3で殆どの場合不都合が無いです。 pyenvで両方共存させることも可能ですが、condaで2/3の切り替えができるので片方でいいです。
-```python
+```bash
 $ pyenv install -l | grep ana
 # 最新版を確認。anaconda3-2.5.0 (2系はanaconda-2.5.0)
 # minicondaがいい人はminicondaを入れてください。
