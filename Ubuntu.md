@@ -8,7 +8,8 @@ http://releases.ubuntu.com/14.04/
 
 https://www.virtualbox.org/wiki/Downloads
 
-## [データサイエンティストを目指す人のpython環境構築 2016](http://qiita.com/y__sama/items/5b62d31cb7e6ed50f02c)
+## データサイエンティストを目指す人のpython環境構築 2016
+[データサイエンティストを目指す人のpython環境構築 2016](http://qiita.com/y__sama/items/5b62d31cb7e6ed50f02c)
 
 - linux: git + pyenv + anaconda(or miniconda)
 
