@@ -1,5 +1,5 @@
 
-
+## 基本
 ```python
 class MyDialog(QDialog):
     def __init__(self, parent=None):
@@ -26,4 +26,21 @@ class MyDialog(QDialog):
         for editor in self.editors:
             t = self.mySettings.value(editor.objectName())
             editor.setText(t)
+```
+
+## 画面サイズの保存
+```python
+画面サイズの保存 †
+def __init__():
+        # 設定を読み込む
+       self.mySettings = QSettings("my company", "hoge Analyser") # レジストリ
+      self.mySettings = QSettings("myMDIApp.ini", QSettings.IniFormat) # iniファイル
+       self.restoreGeometry(self.mySettings.value("abc/geometry")) # QWidgetとQMainWIndow
+       self.restoreState(self.mySettings.value("abc/windowState")) # QMainWindow
+# ウインドウを閉じた時
+def closeEvent(self, event):
+       self.mySettings.setValue("abc/geometry", self.saveGeometry())
+       self.mySettings.setValue("abc/windowState", self.saveState())
+       # 終了処理
+       qApp.quit()
 ```
