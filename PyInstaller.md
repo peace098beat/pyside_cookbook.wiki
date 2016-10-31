@@ -10,7 +10,7 @@ https://github.com/pyinstaller/pyinstaller/issues/2137
 >I have fixed this problem by following the steps:
 Uninstall the PyInstaller downloaded from http://www.pyinstaller.org/
 
-	pip install pyinstaller
+	pip uninstall pyinstaller
 
 >Install the PyInstaller from the GitHub developer repository
 
