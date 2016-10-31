@@ -3,6 +3,26 @@ https://wiki.qt.io/Style-CSSBased
 ### QDark Style Sheet
 
 https://github.com/peace098beat/QDarkStyleSheet
+```bash
+pip install qdarkstyle
+```
+```python
+import sys
+import qdarkstyle
+from PySide import QtGui
+
+
+# create the application and the main window
+app = QtGui.QApplication(sys.argv)
+window = QtGui.QMainWindow()
+
+# setup stylesheet
+app.setStyleSheet(qdarkstyle.load_stylesheet())
+
+# run
+window.show()
+app.exec_()
+```
 
 ### スタイルシートを子供に反映したくないでござる！！！
 
