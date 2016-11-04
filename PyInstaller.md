@@ -1,3 +1,6 @@
+# Document
+[PyInstaller official](https://pythonhosted.org/PyInstaller/usage.html#general-options)
+
 # Failed to execute script *****
 ```bash
 PyInstallerでmatplotlibをインポートしたスクリプトでエラー
