@@ -1,4 +1,4 @@
-# matplotlibを含める
+# Failed to execute script *****
 ```bash
 PyInstallerでmatplotlibをインポートしたスクリプトでエラー
 Failed to execute script pyi_rth_pkgres
