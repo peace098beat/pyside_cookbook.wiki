@@ -108,3 +108,28 @@ ylim = axes.get_ylim()
 axes = line.axes
 axes.relim()
 ```
+
+
+## STYLEを整える
+http://qiita.com/eriksoon/items/b93030ba4dc686ecfbba
+
+```python
+import matplotlib.pyplot as plt
+plt.style.use('default')
+plt.style.use('bmh')
+plt.style.use('dark_background')
+plt.style.use('fivethirtyeight')
+plt.style.use('ggplot')
+plt.style.use('grayscale')
+plt.style.use('seaborn-bright')
+plt.style.use('seaborn-colorblind')
+plt.style.use('seaborn-dark')
+plt.style.use('seaborn-dark-palette')
+plt.style.use('seaborn-darkgrid')
+plt.style.use('seaborn-deep')
+plt.style.use('seaborn-muted')
+plt.style.use('seaborn-pastel')
+plt.style.use('seaborn-ticks')
+plt.style.use('seaborn-white')
+plt.style.use('seaborn-whitegrid')
+```
