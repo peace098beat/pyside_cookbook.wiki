@@ -76,3 +76,35 @@ class FigQFCWave(FigQFCBased):
         self.line[0].figure.canvas.draw()
         self.canvas_update()
 """
+
+## 基本形
+"""python
+line.figure.canvas.draw()
+
+axes = line.axes
+
+canvas = line.figure.canvas
+"""
+## 軸のフォントサイズ
+
+"""python
+# 凡例
+self.axes.legend(legend, fontsize=7)
+# 軸メモリ
+self.axes.tick_params(labelsize=3)
+# メモリの数
+self.axes.locator_params(nbins=8, axis='y', tight=True)
+self.axes.locator_params(nbins=5, axis='x', tight=True)
+"""
+
+
+## 軸のリスケール
+"""python
+
+xlim = axes.get_xlim()
+ylim = axes.get_ylim()
+
+# リスケール
+axes = line.axes
+axes.relim()
+"""
