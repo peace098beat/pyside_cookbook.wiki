@@ -11,6 +11,74 @@ http://matplotlib.org/examples/user_interfaces/embedding_in_qt4_wtoolbar.html
 #### Embed Matplotlib into PyQt as a custom widget | stackoverflow
 http://stackoverflow.com/questions/21250488/embed-matplotlib-into-pyqt-as-a-custom-widget
 
+###基本
+
+```python
+import sys
+import time
+from PySide.QtGui import QApplication, QImage
+from PySide.QtCore import Slot
+from matplotlib import rcParams, use
+
+rcParams['backend.qt4'] = 'PySide'
+use('Qt4Agg')
+
+from matplotlib.backends.backend_qt4agg import FigureCanvasQTAgg as FigureCanvas
+from matplotlib.figure import Figure
+
+import matplotlib.pyplot as plt
+# plt.style.use('dark_background')
+plt.style.use('seaborn-colorblind')
+
+class FigQFCBased(FigureCanvas):
+    """ FigureCanvasウィジェット """
+    DEF_FONTSIZE=10
+
+    def __init__(self, parent=None, width=5, height=4, dpi=72):
+        # fiugrueの生成
+        # self.fig = Figure(figsize=(width, height), dpi=dpi,
+        #                   facecolor=[1, 1, 1], edgecolor=[0, 0, 0],
+        #                   linewidth=1.0,
+        #                   frameon=True, tight_layout=True)
+        # fiugrueの生成
+        self.fig = Figure(figsize=(width, height), dpi=dpi,
+                          linewidth=1.0,
+                          frameon=False, tight_layout=True)
+        # コンストラクタ
+        FigureCanvas.__init__(self, self.fig)
+        # 親のウィジェットを生成
+        self.setParent(parent)
+        # サイズの設定
+        # FigureCanvas.setSizePolicy(self, QtGui.QSizePolicy.Expanding,  QtGui.QSizePolicy.Expanding)
+        # サイズの更新
+        FigureCanvas.updateGeometry(self)
+
+        # axesハンドルの生成
+        self.axes = self.fig.add_subplot(111)
+        # 再描画では上書きしない
+        self.axes.hold(False)
+        # 画像の初期表示
+        self.compute_initial_fiugre()
+    # ***************************************
+    # 補助関数
+    # ***************************************
+    def copy_clipboard(self):
+        from io import BytesIO
+
+        buf = BytesIO()
+        self.fig.savefig(buf)
+        QApplication.clipboard().setImage(QImage.fromData(buf.getvalue()))
+        buf.close()
+
+    def canvas_update(self):
+        self.draw()
+
+    def compute_initial_fiugre(self):
+        """グラフの軸の設定項目を書く"""
+        self.axes.plot([0, 1], [0, 1])
+        self.canvas_update()
+        pass
+```
 
 ### 
 ```
