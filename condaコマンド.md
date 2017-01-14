@@ -26,3 +26,10 @@ conda list / pip list
 pip freeze > package.txt
 
 ```
+
+## PySide用の仮想環境を作る
+pysideはpipだとpython 3.3か2.7しか対応してないので、python 3.3をインストールする。
+
+```
+conda create --name pyside33 python=3.3 pyside
+```
