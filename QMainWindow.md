@@ -79,6 +79,9 @@ class BasedMainWindow(QMainWindow):
 
 	@Slot()
 	def __dumySlot(self, *args, **kw):
+
+		"""メニューのアクションをつなげるダミーのスロット"""
+		
 		print(args, kw)
 		QMessageBox.information(self, "Message", "ダミースロット")
 		self.putStatusbar("Load Dumy Slot",5000)
