@@ -17,14 +17,17 @@ class BasedMainWindow(QMainWindow):
 
 	MAINLOOP_FPS=120
 
+	fileLoaded = Signal(str)
+	
+
 	def __init__(self):
 		super().__init__()
 
 		self.resize(680, 480)
 
 		# メニューバーを作成
-		self._setupMenuUI()
-		self._setupStatusBarUI()
+		self.__setupMenuUI()
+		self.__setupStatusBarUI()
 
 		# メインループ
 		timer = QTimer(self)
@@ -37,7 +40,7 @@ class BasedMainWindow(QMainWindow):
 	# [UI] メニューバー
 	#
 	# =====================================================
-	def _setupMenuUI(self):
+	def __setupMenuUI(self):
 
 		""" メニュ-バーのUIを生成 """
 
@@ -93,6 +96,8 @@ class BasedMainWindow(QMainWindow):
 			msg = "File Load : {}".format(self.loaded_filepath)
 			self.putStatusbar(msg, 5000)
 
+			self.fileLoaded.emit(fileName)
+
 	@Slot()
 	def _runPreference(self):
 		msg="Not Implemented"
@@ -109,7 +114,7 @@ class BasedMainWindow(QMainWindow):
 	# [UI] ステータスバー
 	#
 	# =====================================================
-	def _setupStatusBarUI(self):
+	def __setupStatusBarUI(self):
 
 		"""ステータスバーを生成"""
 
@@ -181,6 +186,9 @@ class BasedMainWindow(QMainWindow):
 		# FPSをステータスバーに表示
 		self.putFPS(self.fps)
 
+
+
+
 if __name__ == '__main__':
     app = QApplication(sys.argv)
     app.lastWindowClosed.connect(app.quit)
@@ -188,6 +196,7 @@ if __name__ == '__main__':
     win = BasedMainWindow()
     win.show()
     sys.exit(app.exec_())
+
 ```
 
 # BasedMainWindowの使い方
@@ -290,3 +299,42 @@ if __name__ == '__main__':
     sys.exit(app.exec_())
 
 ```
+
+
+## BasedMainWindowのシグナルの使い方
+
+```python
+
+#! coding:utf-8
+"""
+BasedMainWindowの使い方
+"""
+
+import sys
+import os
+import time
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+from baseqmainwindow import BasedMainWindow
+
+
+class YourMainWindow(BasedMainWindow):
+
+	""" BaseMainWindwの使いかた """
+	
+	def __init__(self):
+		super().__init__()
+		self.fileLoaded.connect(self.loadedfilename)
+
+	@Slot()
+	def loadedfilename(self, filename):
+		print(filename)
+
+if __name__ == '__main__':
+    app = QApplication(sys.argv)
+    app.lastWindowClosed.connect(app.quit)
+
+    win = YourMainWindow()
+    win.show()
+    sys.exit(app.exec_())
