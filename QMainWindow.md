@@ -338,3 +338,5 @@ if __name__ == '__main__':
     win = YourMainWindow()
     win.show()
     sys.exit(app.exec_())
+
+```
