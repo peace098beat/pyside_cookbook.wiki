@@ -1,7 +1,6 @@
 
 
-```python
-#! coding:utf-8
+```python#! coding:utf-8
 import sys
 import time
 from PySide.QtGui import *
@@ -43,7 +42,8 @@ class BasedMainWindow(QMainWindow):
 		# アクションを作成
 		action_exit = menu_file.addAction('閉じる')
 		action_exit.setShortcut('Ctrl+Q')
-		action_exit.triggered.connect(qApp.quit)
+		# action_exit.triggered.connect(qApp.quit)
+		action_exit.triggered.connect(self.close)
 
 		# アクションを作成
 		action_open = menu_file.addAction('読み込み')
@@ -81,8 +81,7 @@ class BasedMainWindow(QMainWindow):
 	def __dumySlot(self, *args, **kw):
 
 		"""メニューのアクションをつなげるダミーのスロット"""
-		
-		print(args, kw)
+
 		QMessageBox.information(self, "Message", "ダミースロット")
 		self.putStatusbar("Load Dumy Slot",5000)
 
@@ -115,8 +114,8 @@ class BasedMainWindow(QMainWindow):
 
 if __name__ == '__main__':
     app = QApplication(sys.argv)
-    win = BasedMainWindow()
+    app.lastWindowClosed.connect(app.quit) # ウィンドウが全てクローズしたらアプリ終了
+    win = YourMainWindow()
     win.show()
     sys.exit(app.exec_())
-
 ```
