@@ -33,3 +33,11 @@ pysideはpipだとpython 3.3か2.7しか対応してないので、python 3.3を
 ```
 conda create --name pyside33 python=3.3 pyside
 ```
+
+インポートエラーがでなければ成功。
+```python
+#! coding:utf-8
+""" main.py """
+from PySide.QtGui import *
+from PySide.QtCore import *
+```
