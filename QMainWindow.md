@@ -1,4 +1,8 @@
 
+# QMainWindowのテンプレート
+メニューバーとステータスバーを準備.
+メインループも準備。
+メインループのFPSをステータスバーに表示している。
 
 ```python
 #! coding:utf-8
@@ -119,4 +123,43 @@ if __name__ == '__main__':
     win = YourMainWindow()
     win.show()
     sys.exit(app.exec_())
+```
+
+# BasedMainWindowの使い方
+
+```python
+#! coding:utf-8
+"""
+BasedMainWindowの使い方
+"""
+
+import sys
+import time
+from PySide.QtGui import *
+from PySide.QtCore import *
+
+from baseqmainwindow import BasedMainWindow
+
+
+class YourMainWindow(BasedMainWindow):
+	
+	MAINLOOP_FPS=30
+
+	def __init__(self):
+		super().__init__()
+
+	def mainLoop(self, *args, **kw):
+		super().mainLoop()
+		print("Write Your Method ..")
+		
+
+if __name__ == '__main__':
+    app = QApplication(sys.argv)
+    app.lastWindowClosed.connect(app.quit)
+
+    win = YourMainWindow()
+    win.show()
+    sys.exit(app.exec_())
+
+
 ```
