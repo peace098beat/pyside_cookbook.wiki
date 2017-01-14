@@ -23,7 +23,7 @@ pip install pyqt
 conda list / pip list
 
 # パッケージのリストのエクスポート
-pip freeze > package.txt
+pip freeze > requirements.txt
 
 ```
 
