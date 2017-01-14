@@ -37,7 +37,20 @@ conda create --name pyside33 python=3.3 pyside
 インポートエラーがでなければ成功。
 ```python
 #! coding:utf-8
-""" main.py """
+import sys
 from PySide.QtGui import *
 from PySide.QtCore import *
+
+
+class BasedMainWindow(QMainWindow):
+
+	def __init__(self):
+		super().__init__()
+
+
+if __name__ == '__main__':
+    app = QApplication(sys.argv)
+    win = BasedMainWindow()
+    win.show()
+    sys.exit(app.exec_())
 ```
