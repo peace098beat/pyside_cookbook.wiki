@@ -1,3 +1,10 @@
+# インストール
+python3.3だとconda install , pip install でインストールできない。どうもおまじないが必要みたい。
+
+```
+ activate pyside33 # env
+ conda install matplotlib -n pysde33
+```
 
 #### matplotlib examples userinterfaces | matplotlib
 http://matplotlib.org/examples/user_interfaces/index.html
