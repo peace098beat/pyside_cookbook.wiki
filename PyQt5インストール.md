@@ -3,6 +3,17 @@
 
 anacondaをインストールすればはじめから入っている。
 
+```
+> python -V
+Python 3.5.2 :: Anaconda 4.2.0 (64-bit)
+```
+
+(2017/01/18現在)
+```
+> conda list pyqt
+pyqt  5.6.0   py35_0
+```
+
 終わり。
 
 ```python
