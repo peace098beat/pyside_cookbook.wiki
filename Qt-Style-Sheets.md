@@ -1,3 +1,22 @@
+## csssの使い方
+```
+imoprt css
+import css
+app.setStyleSheet(css.orange_style)
+```
+css.py
+```
+orange_style = """
+QToolTip
+{
+     border: 1px solid black;
+     opacity: 100;
+}
+...
+"""
+
+
+```
 ### Gallery of Qt CSS Based Styles
 https://wiki.qt.io/Style-CSSBased
 ### QDark Style Sheet
