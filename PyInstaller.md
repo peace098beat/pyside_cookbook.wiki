@@ -1,6 +1,9 @@
 # Document
 [PyInstaller official](https://pythonhosted.org/PyInstaller/usage.html#general-options)
 
+```
+pyinstaller appmain.py --onefile -w --clean -i icon.icon
+```
 # Failed to execute script *****
 ```bash
 PyInstallerでmatplotlibをインポートしたスクリプトでエラー
